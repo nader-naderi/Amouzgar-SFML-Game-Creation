@@ -1,31 +1,28 @@
-Advanced C# and Game Programming with SFML
-Welcome to the Advanced C# and Game Programming with SFML repository! This repository contains a collection of projects and code examples for students who are learning about advanced C# concepts and game programming using the Simple and Fast Multimedia Library (SFML).
+# Advanced C# and Game Programming with SFML
 
-Getting Started
-To get started with these projects, you'll need to have the following software installed on your computer:
+An Amouzgar teaching-oriented C# prototype demonstrating how to structure a simple game loop and component-based engine using SFML.Net. Intended as a learning example rather than a complete game.
 
-Visual Studio (preferably the latest version)
-SFML (version 2.5.1 or later)
-Once you have these tools installed, you can clone this repository to your local machine and open any of the projects in Visual Studio.
+## Source structure
 
-Projects
-This repository contains several projects that cover a variety of topics, including:
+- `MyFirstSFMLGame/Program.cs`: constructs the game and starts its loop.
+- `MyFirstSFMLGame/Engine/`: scenes, object lifecycle interfaces, resource management and timing.
+- `MyFirstSFMLGame/Components/`: component, transform, sprite renderer, collider, rigidbody and audio examples.
+- `MyFirstSFMLGame/PhysicsEngine/` and `GameScripts/`: prototype physics management and gameplay examples.
 
-Advanced C# concepts, such as delegates, events, and LINQ
-Game programming concepts, such as game loops, input handling, and collision detection
-SFML basics, such as rendering sprites and playing sounds
-Advanced SFML concepts, such as using shaders and creating particle systems
-Each project is located in its own directory and includes a README file with more information about the project and its goals.
+The scene code illustrates object initialization and iteration for updates and drawing. The latest historical commit explicitly records object-instantiation/initialization issues; this is an instructive work-in-progress, not a production-ready reusable engine.
 
-Contributing
-If you find any bugs or issues with these projects, or if you have ideas for new projects or features, please feel free to open an issue or submit a pull request. Contributions are always welcome!
+## Reproduce
 
-Resources
-If you're new to C# or game programming, or if you want to learn more about SFML, here are some resources that may be helpful:
+The project targets .NET 7 and references SFML.Net **2.5.0**. Open `MyFirstSFMLGame.sln` in Visual Studio or attempt:
 
-C# Programming Guide
-SFML Documentation
-Game Programming Patterns
-Game Development Stack Exchange
-#License
-This repository is licensed under the GNU License. See the LICENSE file for more information.
+```sh
+dotnet restore MyFirstSFMLGame.sln
+dotnet build MyFirstSFMLGame.sln
+dotnet run --project MyFirstSFMLGame/MyFirstSFMLGame.csproj
+```
+
+A graphical environment and compatible native SFML dependencies are required. These commands were not executed as part of this review.
+
+## Learning & license
+
+The original teaching goals include advanced C# concepts, game loops, input, rendering, sound and collision detection. See the [GNU Affero General Public License v3 text](LICENSE.txt), and consult the SFML documentation and C# programming guide for study. Contributions and issue reports are welcome.
